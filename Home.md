@@ -10,7 +10,7 @@ Welcome to the amgl wiki!
 * Created initial RCP application
 
 ### 2021-05-04
-* Added e4 tools to Wclipse
+* Added e4 tools to Eclipse
 
 ### 2021-05-02
 * Eclipse download
