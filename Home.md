@@ -1,5 +1,8 @@
 Welcome to the amgl wiki!
 
+## Download
+* [Dummy Installer](https://github.com/rhjoerg/amgl/wiki/amgl-0.0.0.1.msi) (Version 0.0.0.1, proof-of-concept)
+
 ## Dev Diary
 
 ### 2021-05-15
