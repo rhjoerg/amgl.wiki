@@ -1,7 +1,7 @@
 Welcome to the amgl wiki!
 
 ## Download
-* [Dummy Installer](https://github.com/rhjoerg/amgl/wiki/amgl-0.0.0.1.msi) (Version 0.0.0.1, proof-of-concept)
+* [Dummy Installer](https://github.com/rhjoerg/amgl/wiki/files/amgl-launcher.exe) (Version 0.0.0.1, proof-of-concept)
 
 ## Links
 * [C# Async / Await - Make your app more responsive and faster with asynchronous programming](https://www.youtube.com/watch?v=2moh18sh5p4)
